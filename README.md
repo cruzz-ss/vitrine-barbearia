@@ -1,4 +1,4 @@
-# Vitrine Barbearia — Demonstração (@vitrine_sites)
+# Vitrine— Demonstração (@vitrine_sites)
 
 Site vitrine *mobile-first* pensado para negócios locais em Valença - BA: abertura rápida no telemóvel, lista de serviços clara e botão direto para o WhatsApp.
 
